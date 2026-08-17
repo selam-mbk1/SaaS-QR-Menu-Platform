@@ -1,0 +1,6 @@
+{
+  "name": "QR Menu SaaS Platform",
+  "description": "Multi-tenant digital menu SaaS platform for restaurants, cafes, and food businesses featuring multi-branch management, table QR code generation, category and dish cataloging, stock availability controls, and guest menu views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
